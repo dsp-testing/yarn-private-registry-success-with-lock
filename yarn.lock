@@ -2,7 +2,7 @@
 # yarn lockfile v1
 
 
-lodash@4.17.1:
-  version "4.17.1"
-  resolved "https://jfrogghdemo.jfrog.io/artifactory/api/npm/db-dependabot-local/lodash-4.17.1.tgz#e75eaf17a34730c6491d9956f4d81f3a044f01bf"
-  integrity sha512-TU8moLfqGOx1RJogO9uU2d90q0L5J/1g/i4fkdB5ZmQ5qsjwVnCvg5XWuiwqqPNnyBQlQp8ukd9ADTY27dGsiQ==
+lodash@^4.18.1:
+  version "4.18.1"
+  resolved "https://jfrogghdemo.jfrog.io/artifactory/api/npm/db-dependabot-local/lodash-4.18.1.tgz#ff2b66c1f6326d59513de2407bf881439812771c"
+  integrity sha512-dMInicTPVE8d1e5otfwmmjlxkZoUpiVLwyeTdUsi/Caj/gfzzblBcCE5sRHV/AsjuCmxWrte2TNGSYuCeCq+0Q==
